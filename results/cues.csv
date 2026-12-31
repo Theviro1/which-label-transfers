@@ -1,0 +1,9 @@
+teach,learn_cue,test_cue,rule_matches,correct,queries
+X,own,own,821,821,1024
+X,own,shift,777,15,1024
+X,shift,own,815,14,1024
+X,shift,shift,820,7,1024
+A,own,own,5498,5498,8192
+A,own,shift,5535,163,8192
+A,shift,own,5435,181,8192
+A,shift,shift,5571,126,8192
