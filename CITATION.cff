@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying preprint when using these results."
+type: dataset
+title: "Which Label Transfers? Predicting Errors from Prior Associations"
+authors:
+  - family-names: Hao
+    given-names: Jialin
+preferred-citation:
+  type: unpublished
+  title: "Which Label Transfers? Predicting Errors from Prior Associations"
+  authors:
+    - family-names: Hao
+      given-names: Jialin
+  year: 2026
